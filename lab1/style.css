@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    margin: 20px;
+}
+
+#seven,
+#eight {
+    cursor: pointer;
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+    user-select: none;
+}
+
+.active-seven {
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+
+.active-eight {
+    background-color: #047857;
+    color: #fef08a;
+}
+
+#img_container {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+#city {
+    display: block;
+    height: auto;
+}
+
+.controls {
+    display: flex;
+    gap: 8px;
+}
+
+.controls button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
